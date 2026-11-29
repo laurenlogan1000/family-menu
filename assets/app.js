@@ -8,7 +8,7 @@
     stateUrl: 'assets/week-state.json'
   };
 
-  var WEEK = {"week": "2026-11-23", "deck": "Nov 23\u201329", "slots": [{"day": "mon", "date": "2026-11-23", "label": "Monday"}, {"day": "tue", "date": "2026-11-24", "label": "Tuesday"}, {"day": "wed", "date": "2026-11-25", "label": "Wednesday"}, {"day": "thu", "date": "2026-11-26", "label": "Thursday"}, {"day": "fri", "date": "2026-11-27", "label": "Friday"}, {"day": "sat", "date": "2026-11-28", "label": "Saturday"}, {"day": "sun", "date": "2026-11-29", "label": "Sunday"}], "meals": {"italian-wedding-soup": {"id": "italian-wedding-soup", "title": "<a href=\"https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs\">Italian Wedding Soup With Turkey Meatballs</a> + crusty bread", "do": "Italian wedding soup with turkey meatballs, orzo and spinach, about 30 min. Warm the bread.", "well": "4", "protein": "turkey", "prep": [], "url": "https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs", "grocery": [{"id": "g-italian-wedding-soup-0-1122a", "text": "Chicken broth, 3\u00d732 oz cartons (Mon)"}, {"id": "g-italian-wedding-soup-1-1122a", "text": "Lean ground turkey, 1\u00bd lb (Mon)"}, {"id": "g-italian-wedding-soup-2-1122a", "text": "Panko (Mon)"}, {"id": "g-italian-wedding-soup-3-1122a", "text": "Flat-leaf parsley, 1 bunch (Mon)"}, {"id": "g-italian-wedding-soup-4-1122a", "text": "Eggs (Mon)"}, {"id": "g-italian-wedding-soup-5-1122a", "text": "Garlic, 2 heads (Mon, Tue)"}, {"id": "g-italian-wedding-soup-6-1122a", "text": "Parmesan (Mon)"}, {"id": "g-italian-wedding-soup-7-1122a", "text": "Orzo or ditalini, 8 oz (Mon)"}, {"id": "g-italian-wedding-soup-8-1122a", "text": "Baby spinach, 5 oz (Mon)"}, {"id": "g-italian-wedding-soup-9-1122a", "text": "Lemon (Mon)"}, {"id": "g-italian-wedding-soup-10-1122a", "text": "Fresh dill (Mon)"}, {"id": "g-italian-wedding-soup-11-1122a", "text": "Crusty bread loaf (Mon)"}]}, "greek-chicken": {"id": "greek-chicken", "title": "<a href=\"https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad\">Greek Chicken With Cucumber-Feta Salad</a>", "do": "Yogurt-marinated chicken thighs, seared or grilled, with a smashed cucumber, tomato and feta salad; about 30 min.", "well": "4", "protein": "chicken", "prep": [], "url": "https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad", "grocery": [{"id": "g-greek-chicken-0-1122a", "text": "Plain Greek yogurt, 16 oz (Tue)"}, {"id": "g-greek-chicken-1-1122a", "text": "Boneless, skinless chicken thighs, 2 lb (Tue)"}, {"id": "g-greek-chicken-2-1122a", "text": "Persian or mini cucumbers, 1\u00bd lb (Tue)"}, {"id": "g-greek-chicken-3-1122a", "text": "Ripe tomatoes, 1 lb (Tue)"}, {"id": "g-greek-chicken-4-1122a", "text": "Feta, 4 oz (Tue)"}, {"id": "g-greek-chicken-5-1122a", "text": "Kalamata olives, pitted (Tue)"}]}, "mama-huhu": {"id": "mama-huhu", "title": "Mama Huhu + steamed peas", "do": "Pickup. Steam frozen peas.", "well": "4", "protein": "out", "prep": [], "grocery": [{"id": "g-mama-huhu-0-1122a", "text": "Frozen peas, 1 bag (Wed)"}]}, "thanksgiving": {"id": "thanksgiving", "title": "Thanksgiving dinner", "do": "Thanksgiving.", "well": "4", "protein": "turkey", "prep": [], "grocery": []}, "thanksgiving-leftovers": {"id": "thanksgiving-leftovers", "title": "Thanksgiving leftovers", "do": "Reheat leftover turkey and sides.", "well": "3", "protein": "turkey", "prep": [], "grocery": []}, "shake-shack": {"id": "shake-shack", "title": "Shake Shack + carrot sticks", "do": "Pickup. Cut carrot sticks.", "well": "3", "protein": "out", "prep": [], "grocery": [{"id": "g-shake-shack-0-1122a", "text": "Carrots, 1 lb (Sat)"}]}, "ponzu-salmon": {"id": "ponzu-salmon", "title": "Lauren\u2019s ponzu salmon + rice + frozen carrots", "do": "Cook salmon with ponzu, sesame oil and sesame shabu; finish with lime, cilantro and green onions. Make rice. Steam frozen carrots.", "well": "4", "protein": "fish", "prep": [], "grocery": [{"id": "g-ponzu-salmon-0-1122a", "text": "Salmon fillets, 1\u00bd lb (Sun)"}, {"id": "g-ponzu-salmon-1-1122a", "text": "Ponzu (Sun)"}, {"id": "g-ponzu-salmon-2-1122a", "text": "Toasted sesame oil (Sun)"}, {"id": "g-ponzu-salmon-3-1122a", "text": "Sesame shabu sauce (Sun)"}, {"id": "g-ponzu-salmon-4-1122a", "text": "Limes, 2 (Sun)"}, {"id": "g-ponzu-salmon-5-1122a", "text": "Cilantro, 1 bunch (Sun)"}, {"id": "g-ponzu-salmon-6-1122a", "text": "Green onions, 1 bunch (Sun)"}, {"id": "g-ponzu-salmon-7-1122a", "text": "White rice (Sun)"}, {"id": "g-ponzu-salmon-8-1122a", "text": "Frozen carrots, 1 bag (Sun)"}]}}, "order": ["italian-wedding-soup", "greek-chicken", "mama-huhu", "thanksgiving", "thanksgiving-leftovers", "shake-shack", "ponzu-salmon"], "shops": [{"id": "sunday", "title": "Sunday shop", "days": ["mon", "tue", "wed", "thu"]}, {"id": "thursday", "title": "Thursday shop", "days": ["fri", "sat", "sun"]}]};
+  var WEEK = {"week": "2026-11-30", "deck": "Nov 30\u2013Dec 6", "slots": [{"day": "mon", "date": "2026-11-30", "label": "Monday"}, {"day": "tue", "date": "2026-12-01", "label": "Tuesday"}, {"day": "wed", "date": "2026-12-02", "label": "Wednesday"}, {"day": "thu", "date": "2026-12-03", "label": "Thursday"}, {"day": "fri", "date": "2026-12-04", "label": "Friday"}, {"day": "sat", "date": "2026-12-05", "label": "Saturday"}, {"day": "sun", "date": "2026-12-06", "label": "Sunday"}], "meals": {"italian-wedding-soup": {"id": "italian-wedding-soup", "title": "<a href=\"https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs\">Italian Wedding Soup With Turkey Meatballs</a> + crusty bread", "do": "Italian wedding soup with turkey meatballs (1\u00bd lb turkey), orzo and spinach in turkey or chicken broth, about 30 min. Warm the bread.", "well": "4", "protein": "turkey", "prep": [], "grocery": [{"id": "g-italian-wedding-soup-0-1129a", "text": "Chicken broth, 3\u00d732 oz cartons (Mon)"}, {"id": "g-italian-wedding-soup-1-1129a", "text": "Lean ground turkey, 1\u00bd lb (Mon)"}, {"id": "g-italian-wedding-soup-2-1129a", "text": "Panko, \u00be cup (Mon)"}, {"id": "g-italian-wedding-soup-3-1129a", "text": "Flat-leaf parsley, 1 bunch (Mon, Wed)"}, {"id": "g-italian-wedding-soup-4-1129a", "text": "Garlic, 1 head (Mon, Thu)"}, {"id": "g-italian-wedding-soup-5-1129a", "text": "Orzo or ditalini, 8 oz (Mon)"}, {"id": "g-italian-wedding-soup-6-1129a", "text": "Baby spinach, 5 oz (Mon)"}, {"id": "g-italian-wedding-soup-7-1129a", "text": "Lemon, 1 (Mon)"}, {"id": "g-italian-wedding-soup-8-1129a", "text": "Fresh dill (Mon)"}, {"id": "g-italian-wedding-soup-9-1129a", "text": "Crusty bread loaf (Mon)"}], "url": "https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs"}, "mama-huhu": {"id": "mama-huhu", "title": "Mama Huhu", "do": "Pickup.", "well": "4", "protein": "out", "prep": [], "grocery": []}, "grilled-pork-tenderloin": {"id": "grilled-pork-tenderloin", "title": "Mami\u2019s grilled pork tenderloin + <a href=\"https://cooking.nytimes.com/recipes/1017454-grilled-broccoli\">Grilled Broccoli</a>", "do": "Pork tenderloin with Mami\u2019s dry rub, grilled on the Traeger to 145\u00b0F, with grilled broccoli; about 40 min.", "well": "3", "protein": "pork", "prep": [], "grocery": [{"id": "g-grilled-pork-tenderloin-0-1129a", "text": "Pork tenderloin, 1\u00bd lb (Wed)"}, {"id": "g-grilled-pork-tenderloin-1-1129a", "text": "Broccoli, 1 large head (about 2 lb) (Wed)"}, {"id": "g-grilled-pork-tenderloin-2-1129a", "text": "Tamari or soy sauce (Wed)"}], "url": "https://cooking.nytimes.com/recipes/1017454-grilled-broccoli"}, "greek-chicken": {"id": "greek-chicken", "title": "<a href=\"https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad\">Greek Chicken With Cucumber-Feta Salad</a>", "do": "Yogurt-marinated chicken thighs seared, with a smashed cucumber, tomato and feta salad, about 30 min. Salt and drain the cucumbers and tomatoes before cooking the chicken.", "well": "4", "protein": "chicken", "prep": [], "grocery": [{"id": "g-greek-chicken-0-1129a", "text": "Plain Greek yogurt, 1\u00bd cups (Thu)"}, {"id": "g-greek-chicken-1-1129a", "text": "Boneless, skinless chicken thighs, 2 lb (Thu)"}, {"id": "g-greek-chicken-2-1129a", "text": "Cucumbers (Persian or mini), 1\u00bd lb (Thu)"}, {"id": "g-greek-chicken-3-1129a", "text": "Ripe tomatoes, 1 lb (Thu)"}, {"id": "g-greek-chicken-4-1129a", "text": "Feta, 4 oz (Thu)"}, {"id": "g-greek-chicken-5-1129a", "text": "Kalamata olives, pitted, \u00bd cup (Thu)"}], "url": "https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad"}, "breakfast-for-dinner": {"id": "breakfast-for-dinner", "title": "Breakfast for dinner: French toast, scrambled eggs, arugula salad (for Lauren), tomatoes and fruit for the kids", "do": "Make French toast. Scramble eggs. Toss arugula salad; slice tomatoes and fruit.", "well": "3", "protein": "eggs", "prep": [], "grocery": [{"id": "g-breakfast-for-dinner-0-1129a", "text": "Eggs, 1 dozen (Fri)"}, {"id": "g-breakfast-for-dinner-1-1129a", "text": "Sliced bread, 1 loaf (Fri)"}, {"id": "g-breakfast-for-dinner-2-1129a", "text": "Arugula (Fri)"}, {"id": "g-breakfast-for-dinner-3-1129a", "text": "Tomatoes (Fri)"}, {"id": "g-breakfast-for-dinner-4-1129a", "text": "Fruit (Fri)"}]}, "sol-food": {"id": "sol-food", "title": "Sol Food", "do": "Pickup.", "well": "4", "protein": "out", "prep": [], "grocery": []}, "halibut-lemon-basil": {"id": "halibut-lemon-basil", "title": "Lemon-basil halibut + quinoa + green beans", "do": "Marinate halibut in lemon zest and juice, chopped basil, garlic and olive oil, 30 min. Grill on the Traeger or pan-sear, 4\u20135 min per side. Cook quinoa. Steam green beans.", "well": "4", "protein": "fish", "prep": [{"kind": "thaw", "item": "halibut from freezer to fridge", "nightsBefore": 1}], "grocery": [{"id": "g-halibut-lemon-basil-0-1129a", "text": "Halibut fillets, 1\u00bd lb (Sun) \u2014 freeze until Sat night"}, {"id": "g-halibut-lemon-basil-1-1129a", "text": "Lemons, 2 (Sun)"}, {"id": "g-halibut-lemon-basil-2-1129a", "text": "Fresh basil, 1 bunch (Sun)"}, {"id": "g-halibut-lemon-basil-3-1129a", "text": "Garlic, 1 head (Sun)"}, {"id": "g-halibut-lemon-basil-4-1129a", "text": "Green beans, 1 lb (Sun)"}]}}, "order": ["italian-wedding-soup", "mama-huhu", "grilled-pork-tenderloin", "greek-chicken", "breakfast-for-dinner", "sol-food", "halibut-lemon-basil"], "shops": [{"id": "sunday", "title": "Sunday shop (Mon\u2013Thu)", "days": ["mon", "tue", "wed", "thu"]}, {"id": "thursday", "title": "Thursday shop (Fri\u2013Sun)", "days": ["fri", "sat", "sun"]}]};
   var STATEKEY = 'family-menu-week-state-v2'; // order + meal-keyed scores + updatedAt
   var GKEY = 'family-menu-grocery-v3-' + WEEK.week; // week-scoped so removed checks don't carry over
   var RKEY = 'family-menu-sync-rate-v1';
@@ -81,6 +81,13 @@
         };
       }
     });
+    var cleaned = sanitizeOrder(s.order);
+    if (cleaned.join(' ') !== (s.order || []).join(' ')) {
+      s.order = cleaned;
+      saveLocal(STATEKEY, s);
+    } else {
+      s.order = cleaned;
+    }
     return s;
   }
 
@@ -173,9 +180,9 @@
     var next = emptyState();
     next.updatedAt = remoteAt || new Date().toISOString();
     if (Array.isArray(remote.order) && remote.order.length === WEEK.order.length) {
-      next.order = remote.order.slice();
+      next.order = sanitizeOrder(remote.order.slice());
     } else {
-      next.order = local.order.slice();
+      next.order = sanitizeOrder(local.order.slice());
     }
     next.scores = normalizeRemoteScores(remote);
     setState(next);
@@ -272,30 +279,50 @@
     var buckets = {};
     shops.forEach(function (sh) { buckets[sh.id] = []; });
     var seen = {};
+    function plainTitle(html) {
+      var d = document.createElement('div');
+      d.innerHTML = html || '';
+      return (d.textContent || d.innerText || '').replace(/\s+/g, ' ').trim();
+    }
+    function retagGroceryText(raw, cookLabel) {
+      var text = String(raw || '');
+      if (/\((Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s*(Mon|Tue|Wed|Thu|Fri|Sat|Sun)/.test(text)) return text;
+      if (/\((Mon|Tue|Wed|Thu|Fri|Sat|Sun)\)/.test(text)) {
+        var replaced = 0;
+        return text.replace(/\((Mon|Tue|Wed|Thu|Fri|Sat|Sun)\)/g, function (m) {
+          if (replaced) return m;
+          replaced += 1;
+          return '(' + cookLabel + ')';
+        });
+      }
+      return text.replace(/\s+$/, '') + ' (' + cookLabel + ')';
+    }
     order.forEach(function (mealId, i) {
       var meal = WEEK.meals[mealId];
       if (!meal || !meal.grocery) return;
       var shop = shopForSlotIndex(i);
       var cookLabel = shortDay(WEEK.slots[i].label);
+      var items = [];
       meal.grocery.forEach(function (item) {
         if (seen[item.id]) return;
         seen[item.id] = true;
-        // Retag cook day on every render so swaps update grocery day labels
-        var text = String(item.text || '').replace(/\s*\((Mon|Tue|Wed|Thu|Fri|Sat|Sun)\)\s*$/, '');
-        text = text.replace(/\s+$/, '') + ' (' + cookLabel + ')';
-        buckets[shop].push({ id: item.id, text: text });
+        items.push({ id: item.id, text: retagGroceryText(item.text, cookLabel) });
       });
+      if (items.length) buckets[shop].push({ mealId: mealId, title: plainTitle(meal.title), items: items });
     });
 
-    function shopHtml(name, title, items) {
+    function shopHtml(name, title, groups) {
       var labels = '';
-      if (name === 'sunday' && items.length === 0) {
-        labels = '<label data-id="s-passed"><input type="checkbox"><span>(Sunday shop already passed — use Wednesday list)</span></label>';
+      if (name === 'sunday' && groups.length === 0) {
+        labels = '<label data-id="s-passed"><input type="checkbox"><span>(Sunday shop already passed — use the Thursday shop for Fri–Sun)</span></label>';
       }
-      items.forEach(function (it) {
-        labels += '<label data-id="' + it.id + '"><input type="checkbox"><span>' + it.text + '</span></label>';
+      groups.forEach(function (g) {
+        if (g.title) labels += '<h4 class="gmeal">' + g.title + '</h4>';
+        (g.items || []).forEach(function (it) {
+          labels += '<label data-id="' + it.id + '"><input type="checkbox"><span>' + it.text + '</span></label>';
+        });
       });
-      return '<section class="grocery" data-shop="' + name + '"><div class="gh">' + title + '</div><div class="gb"><h4>List</h4>' + labels + '</div></section>';
+      return '<section class="grocery" data-shop="' + name + '"><div class="gh">' + title + '</div><div class="gb">' + labels + '</div></section>';
     }
 
     root.innerHTML = shops.map(function (sh) { return shopHtml(sh.id, sh.title, buckets[sh.id]); }).join('');
@@ -537,9 +564,14 @@
 
   function groceryLines(shopEl) {
     var lines = [];
-    shopEl.querySelectorAll('label[data-id]').forEach(function (label) {
-      if (label.classList.contains('done')) return;
-      var span = label.querySelector('span');
+    shopEl.querySelectorAll('h4.gmeal, label[data-id]').forEach(function (el) {
+      if (el.tagName === 'H4') {
+        var heading = el.textContent.trim();
+        if (heading) lines.push(heading);
+        return;
+      }
+      if (el.classList.contains('done')) return;
+      var span = el.querySelector('span');
       if (span) lines.push(span.textContent.trim());
     });
     return lines;

@@ -1,47 +1,47 @@
 {
-  "week": "2026-11-23",
-  "updatedAt": "2026-11-24T23:10:53Z",
+  "week": "2026-11-30",
+  "updatedAt": "2026-11-29T15:19:10Z",
   "order": [
-    "pizza-out",
-    "arroz-con-pollo",
-    "classic-baked-mac",
-    "thanksgiving",
-    "thanksgiving-leftovers",
-    "shake-shack",
-    "ponzu-salmon"
+    "italian-wedding-soup",
+    "mama-huhu",
+    "grilled-pork-tenderloin",
+    "greek-chicken",
+    "breakfast-for-dinner",
+    "sol-food",
+    "halibut-lemon-basil"
   ],
   "scores": {
-    "thanksgiving": {
+    "italian-wedding-soup": {
       "well": "4",
       "likes": "",
       "ease": ""
     },
-    "thanksgiving-leftovers": {
-      "well": "3",
-      "likes": "",
-      "ease": ""
-    },
-    "shake-shack": {
-      "well": "3",
-      "likes": "",
-      "ease": ""
-    },
-    "ponzu-salmon": {
+    "mama-huhu": {
       "well": "4",
       "likes": "",
       "ease": ""
     },
-    "pizza-out": {
+    "grilled-pork-tenderloin": {
       "well": "3",
       "likes": "",
       "ease": ""
     },
-    "classic-baked-mac": {
+    "greek-chicken": {
       "well": "4",
       "likes": "",
       "ease": ""
     },
-    "arroz-con-pollo": {
+    "breakfast-for-dinner": {
+      "well": "3",
+      "likes": "",
+      "ease": ""
+    },
+    "sol-food": {
+      "well": "4",
+      "likes": "",
+      "ease": ""
+    },
+    "halibut-lemon-basil": {
       "well": "4",
       "likes": "",
       "ease": ""

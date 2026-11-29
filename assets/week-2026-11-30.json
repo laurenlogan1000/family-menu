@@ -1,0 +1,266 @@
+{
+  "week": "2026-11-30",
+  "deck": "Nov 30–Dec 6",
+  "slots": [
+    {
+      "day": "mon",
+      "date": "2026-11-30",
+      "label": "Monday"
+    },
+    {
+      "day": "tue",
+      "date": "2026-12-01",
+      "label": "Tuesday"
+    },
+    {
+      "day": "wed",
+      "date": "2026-12-02",
+      "label": "Wednesday"
+    },
+    {
+      "day": "thu",
+      "date": "2026-12-03",
+      "label": "Thursday"
+    },
+    {
+      "day": "fri",
+      "date": "2026-12-04",
+      "label": "Friday"
+    },
+    {
+      "day": "sat",
+      "date": "2026-12-05",
+      "label": "Saturday"
+    },
+    {
+      "day": "sun",
+      "date": "2026-12-06",
+      "label": "Sunday"
+    }
+  ],
+  "meals": {
+    "italian-wedding-soup": {
+      "id": "italian-wedding-soup",
+      "title": "<a href=\"https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs\">Italian Wedding Soup With Turkey Meatballs</a> + crusty bread",
+      "do": "Italian wedding soup with turkey meatballs (1½ lb turkey), orzo and spinach in turkey or chicken broth, about 30 min. Warm the bread.",
+      "well": "4",
+      "protein": "turkey",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-italian-wedding-soup-0-1129a",
+          "text": "Chicken broth, 3×32 oz cartons (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-1-1129a",
+          "text": "Lean ground turkey, 1½ lb (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-2-1129a",
+          "text": "Panko, ¾ cup (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-3-1129a",
+          "text": "Flat-leaf parsley, 1 bunch (Mon, Wed)"
+        },
+        {
+          "id": "g-italian-wedding-soup-4-1129a",
+          "text": "Garlic, 1 head (Mon, Thu)"
+        },
+        {
+          "id": "g-italian-wedding-soup-5-1129a",
+          "text": "Orzo or ditalini, 8 oz (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-6-1129a",
+          "text": "Baby spinach, 5 oz (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-7-1129a",
+          "text": "Lemon, 1 (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-8-1129a",
+          "text": "Fresh dill (Mon)"
+        },
+        {
+          "id": "g-italian-wedding-soup-9-1129a",
+          "text": "Crusty bread loaf (Mon)"
+        }
+      ],
+      "url": "https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs"
+    },
+    "mama-huhu": {
+      "id": "mama-huhu",
+      "title": "Mama Huhu",
+      "do": "Pickup.",
+      "well": "4",
+      "protein": "out",
+      "prep": [],
+      "grocery": []
+    },
+    "grilled-pork-tenderloin": {
+      "id": "grilled-pork-tenderloin",
+      "title": "Mami’s grilled pork tenderloin + <a href=\"https://cooking.nytimes.com/recipes/1017454-grilled-broccoli\">Grilled Broccoli</a>",
+      "do": "Pork tenderloin with Mami’s dry rub, grilled on the Traeger to 145°F, with grilled broccoli; about 40 min.",
+      "well": "3",
+      "protein": "pork",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-grilled-pork-tenderloin-0-1129a",
+          "text": "Pork tenderloin, 1½ lb (Wed)"
+        },
+        {
+          "id": "g-grilled-pork-tenderloin-1-1129a",
+          "text": "Broccoli, 1 large head (about 2 lb) (Wed)"
+        },
+        {
+          "id": "g-grilled-pork-tenderloin-2-1129a",
+          "text": "Tamari or soy sauce (Wed)"
+        }
+      ],
+      "url": "https://cooking.nytimes.com/recipes/1017454-grilled-broccoli"
+    },
+    "greek-chicken": {
+      "id": "greek-chicken",
+      "title": "<a href=\"https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad\">Greek Chicken With Cucumber-Feta Salad</a>",
+      "do": "Yogurt-marinated chicken thighs seared, with a smashed cucumber, tomato and feta salad, about 30 min. Salt and drain the cucumbers and tomatoes before cooking the chicken.",
+      "well": "4",
+      "protein": "chicken",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-greek-chicken-0-1129a",
+          "text": "Plain Greek yogurt, 1½ cups (Thu)"
+        },
+        {
+          "id": "g-greek-chicken-1-1129a",
+          "text": "Boneless, skinless chicken thighs, 2 lb (Thu)"
+        },
+        {
+          "id": "g-greek-chicken-2-1129a",
+          "text": "Cucumbers (Persian or mini), 1½ lb (Thu)"
+        },
+        {
+          "id": "g-greek-chicken-3-1129a",
+          "text": "Ripe tomatoes, 1 lb (Thu)"
+        },
+        {
+          "id": "g-greek-chicken-4-1129a",
+          "text": "Feta, 4 oz (Thu)"
+        },
+        {
+          "id": "g-greek-chicken-5-1129a",
+          "text": "Kalamata olives, pitted, ½ cup (Thu)"
+        }
+      ],
+      "url": "https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad"
+    },
+    "breakfast-for-dinner": {
+      "id": "breakfast-for-dinner",
+      "title": "Breakfast for dinner: French toast, scrambled eggs, arugula salad (for Lauren), tomatoes and fruit for the kids",
+      "do": "Make French toast. Scramble eggs. Toss arugula salad; slice tomatoes and fruit.",
+      "well": "3",
+      "protein": "eggs",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-breakfast-for-dinner-0-1129a",
+          "text": "Eggs, 1 dozen (Fri)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-1-1129a",
+          "text": "Sliced bread, 1 loaf (Fri)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-2-1129a",
+          "text": "Arugula (Fri)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-3-1129a",
+          "text": "Tomatoes (Fri)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-4-1129a",
+          "text": "Fruit (Fri)"
+        }
+      ]
+    },
+    "sol-food": {
+      "id": "sol-food",
+      "title": "Sol Food",
+      "do": "Pickup.",
+      "well": "4",
+      "protein": "out",
+      "prep": [],
+      "grocery": []
+    },
+    "halibut-lemon-basil": {
+      "id": "halibut-lemon-basil",
+      "title": "Lemon-basil halibut + quinoa + green beans",
+      "do": "Marinate halibut in lemon zest and juice, chopped basil, garlic and olive oil, 30 min. Grill on the Traeger or pan-sear, 4–5 min per side. Cook quinoa. Steam green beans.",
+      "well": "4",
+      "protein": "fish",
+      "prep": [
+        {
+          "kind": "thaw",
+          "item": "halibut from freezer to fridge",
+          "nightsBefore": 1
+        }
+      ],
+      "grocery": [
+        {
+          "id": "g-halibut-lemon-basil-0-1129a",
+          "text": "Halibut fillets, 1½ lb (Sun) — freeze until Sat night"
+        },
+        {
+          "id": "g-halibut-lemon-basil-1-1129a",
+          "text": "Lemons, 2 (Sun)"
+        },
+        {
+          "id": "g-halibut-lemon-basil-2-1129a",
+          "text": "Fresh basil, 1 bunch (Sun)"
+        },
+        {
+          "id": "g-halibut-lemon-basil-3-1129a",
+          "text": "Garlic, 1 head (Sun)"
+        },
+        {
+          "id": "g-halibut-lemon-basil-4-1129a",
+          "text": "Green beans, 1 lb (Sun)"
+        }
+      ]
+    }
+  },
+  "order": [
+    "italian-wedding-soup",
+    "mama-huhu",
+    "grilled-pork-tenderloin",
+    "greek-chicken",
+    "breakfast-for-dinner",
+    "sol-food",
+    "halibut-lemon-basil"
+  ],
+  "shops": [
+    {
+      "id": "sunday",
+      "title": "Sunday shop (Mon–Thu)",
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "id": "thursday",
+      "title": "Thursday shop (Fri–Sun)",
+      "days": [
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}
