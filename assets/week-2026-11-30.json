@@ -41,8 +41,8 @@
   "meals": {
     "italian-wedding-soup": {
       "id": "italian-wedding-soup",
-      "title": "<a href=\"https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs\">Italian Wedding Soup With Turkey Meatballs</a> + crusty bread",
-      "do": "Italian wedding soup with turkey meatballs (1½ lb turkey), orzo and spinach in turkey or chicken broth, about 30 min. Warm the bread.",
+      "title": "<a href=\"https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs\">Italian Wedding Soup With Turkey Meatballs</a>",
+      "do": "Italian wedding soup with turkey meatballs (1½ lb turkey), orzo and spinach in turkey or chicken broth, about 30 min.",
       "well": "4",
       "protein": "turkey",
       "prep": [],
@@ -82,10 +82,6 @@
         {
           "id": "g-italian-wedding-soup-8-1129a",
           "text": "Fresh dill (Mon)"
-        },
-        {
-          "id": "g-italian-wedding-soup-9-1129a",
-          "text": "Crusty bread loaf (Mon)"
         }
       ],
       "url": "https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs"
@@ -93,7 +89,7 @@
     "grilled-pork-tenderloin": {
       "id": "grilled-pork-tenderloin",
       "title": "Mami’s grilled pork tenderloin + <a href=\"https://cooking.nytimes.com/recipes/1017454-grilled-broccoli\">Grilled Broccoli</a>",
-      "do": "Pork tenderloin with Mami’s dry rub, grilled on the Traeger to 145°F, with grilled broccoli; about 40 min.",
+      "do": "Pork tenderloin with Mami’s dry rub, grilled on the Traeger to 145°F; about 40 min.",
       "well": "3",
       "protein": "pork",
       "prep": [],
@@ -125,7 +121,7 @@
     "halibut-lemon-basil": {
       "id": "halibut-lemon-basil",
       "title": "Lemon-basil halibut + quinoa + green beans",
-      "do": "Marinate halibut in lemon zest and juice, chopped basil, garlic and olive oil, 30 min. Grill on the Traeger or pan-sear, 4–5 min per side. Cook quinoa. Steam green beans.",
+      "do": "Lemon-basil halibut: marinate 30 min in lemon zest and juice, chopped basil, garlic and olive oil, then grill on the Traeger or pan-sear, 4–5 min per side.",
       "well": "4",
       "protein": "fish",
       "prep": [
@@ -200,7 +196,7 @@
     "mami-flank-steak": {
       "id": "mami-flank-steak",
       "title": "Mami’s flank steak + potatoes + salad",
-      "do": "Mami’s flank steak grilled on the Traeger, with potatoes and salad; about 30 min.",
+      "do": "Mami’s flank steak grilled on the Traeger; about 30 min.",
       "well": "4",
       "protein": "beef",
       "prep": [
