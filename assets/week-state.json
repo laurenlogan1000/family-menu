@@ -1,13 +1,13 @@
 {
   "week": "2026-11-30",
-  "updatedAt": "2026-11-29T15:19:10Z",
+  "updatedAt": "2026-11-30T05:48:08Z",
   "order": [
     "italian-wedding-soup",
-    "mama-huhu",
+    "hog-island",
     "grilled-pork-tenderloin",
-    "greek-chicken",
-    "breakfast-for-dinner",
+    "bbq-chicken-bowls",
     "sol-food",
+    "mami-flank-steak",
     "halibut-lemon-basil"
   ],
   "scores": {
@@ -16,22 +16,7 @@
       "likes": "",
       "ease": ""
     },
-    "mama-huhu": {
-      "well": "4",
-      "likes": "",
-      "ease": ""
-    },
     "grilled-pork-tenderloin": {
-      "well": "3",
-      "likes": "",
-      "ease": ""
-    },
-    "greek-chicken": {
-      "well": "4",
-      "likes": "",
-      "ease": ""
-    },
-    "breakfast-for-dinner": {
       "well": "3",
       "likes": "",
       "ease": ""
@@ -42,6 +27,21 @@
       "ease": ""
     },
     "halibut-lemon-basil": {
+      "well": "4",
+      "likes": "",
+      "ease": ""
+    },
+    "hog-island": {
+      "well": "4",
+      "likes": "",
+      "ease": ""
+    },
+    "bbq-chicken-bowls": {
+      "well": "4",
+      "likes": "",
+      "ease": ""
+    },
+    "mami-flank-steak": {
       "well": "4",
       "likes": "",
       "ease": ""

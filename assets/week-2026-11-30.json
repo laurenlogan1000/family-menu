@@ -65,7 +65,7 @@
         },
         {
           "id": "g-italian-wedding-soup-4-1129a",
-          "text": "Garlic, 1 head (Mon, Thu)"
+          "text": "Garlic, 1 head (Mon)"
         },
         {
           "id": "g-italian-wedding-soup-5-1129a",
@@ -90,15 +90,6 @@
       ],
       "url": "https://cooking.nytimes.com/recipes/1019925-italian-wedding-soup-with-turkey-meatballs"
     },
-    "mama-huhu": {
-      "id": "mama-huhu",
-      "title": "Mama Huhu",
-      "do": "Pickup.",
-      "well": "4",
-      "protein": "out",
-      "prep": [],
-      "grocery": []
-    },
     "grilled-pork-tenderloin": {
       "id": "grilled-pork-tenderloin",
       "title": "Mami’s grilled pork tenderloin + <a href=\"https://cooking.nytimes.com/recipes/1017454-grilled-broccoli\">Grilled Broccoli</a>",
@@ -117,80 +108,15 @@
         },
         {
           "id": "g-grilled-pork-tenderloin-2-1129a",
-          "text": "Tamari or soy sauce (Wed)"
+          "text": "Tamari or soy sauce (Wed, Sat)"
         }
       ],
       "url": "https://cooking.nytimes.com/recipes/1017454-grilled-broccoli"
     },
-    "greek-chicken": {
-      "id": "greek-chicken",
-      "title": "<a href=\"https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad\">Greek Chicken With Cucumber-Feta Salad</a>",
-      "do": "Yogurt-marinated chicken thighs seared, with a smashed cucumber, tomato and feta salad, about 30 min. Salt and drain the cucumbers and tomatoes before cooking the chicken.",
-      "well": "4",
-      "protein": "chicken",
-      "prep": [],
-      "grocery": [
-        {
-          "id": "g-greek-chicken-0-1129a",
-          "text": "Plain Greek yogurt, 1½ cups (Thu)"
-        },
-        {
-          "id": "g-greek-chicken-1-1129a",
-          "text": "Boneless, skinless chicken thighs, 2 lb (Thu)"
-        },
-        {
-          "id": "g-greek-chicken-2-1129a",
-          "text": "Cucumbers (Persian or mini), 1½ lb (Thu)"
-        },
-        {
-          "id": "g-greek-chicken-3-1129a",
-          "text": "Ripe tomatoes, 1 lb (Thu)"
-        },
-        {
-          "id": "g-greek-chicken-4-1129a",
-          "text": "Feta, 4 oz (Thu)"
-        },
-        {
-          "id": "g-greek-chicken-5-1129a",
-          "text": "Kalamata olives, pitted, ½ cup (Thu)"
-        }
-      ],
-      "url": "https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad"
-    },
-    "breakfast-for-dinner": {
-      "id": "breakfast-for-dinner",
-      "title": "Breakfast for dinner: French toast, scrambled eggs, arugula salad (for Lauren), tomatoes and fruit for the kids",
-      "do": "Make French toast. Scramble eggs. Toss arugula salad; slice tomatoes and fruit.",
-      "well": "3",
-      "protein": "eggs",
-      "prep": [],
-      "grocery": [
-        {
-          "id": "g-breakfast-for-dinner-0-1129a",
-          "text": "Eggs, 1 dozen (Fri)"
-        },
-        {
-          "id": "g-breakfast-for-dinner-1-1129a",
-          "text": "Sliced bread, 1 loaf (Fri)"
-        },
-        {
-          "id": "g-breakfast-for-dinner-2-1129a",
-          "text": "Arugula (Fri)"
-        },
-        {
-          "id": "g-breakfast-for-dinner-3-1129a",
-          "text": "Tomatoes (Fri)"
-        },
-        {
-          "id": "g-breakfast-for-dinner-4-1129a",
-          "text": "Fruit (Fri)"
-        }
-      ]
-    },
     "sol-food": {
       "id": "sol-food",
       "title": "Sol Food",
-      "do": "Pickup.",
+      "do": "Pickup. Order chicken or pork, not beef.",
       "well": "4",
       "protein": "out",
       "prep": [],
@@ -223,23 +149,106 @@
           "text": "Fresh basil, 1 bunch (Sun)"
         },
         {
-          "id": "g-halibut-lemon-basil-3-1129a",
-          "text": "Garlic, 1 head (Sun)"
-        },
-        {
           "id": "g-halibut-lemon-basil-4-1129a",
           "text": "Green beans, 1 lb (Sun)"
+        },
+        {
+          "id": "g-halibut-lemon-basil-5-1129b",
+          "text": "Quinoa (Sun)"
+        }
+      ]
+    },
+    "hog-island": {
+      "id": "hog-island",
+      "title": "Hog Island Oyster Co. (Larkspur)",
+      "do": "Dinner out.",
+      "well": "4",
+      "protein": "out",
+      "prep": [],
+      "grocery": []
+    },
+    "bbq-chicken-bowls": {
+      "id": "bbq-chicken-bowls",
+      "title": "Shredded BBQ chicken bowls + roasted potatoes + slaw",
+      "do": "Shredded barbecue chicken breast bowls with roasted potatoes and slaw.",
+      "well": "4",
+      "protein": "chicken",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-bbq-chicken-0-1129b",
+          "text": "Boneless, skinless chicken breasts, 2 lb (Thu)"
+        },
+        {
+          "id": "g-bbq-chicken-1-1129b",
+          "text": "Barbecue sauce (Thu)"
+        },
+        {
+          "id": "g-bbq-chicken-2-1129b",
+          "text": "Potatoes, 2 lb (Thu)"
+        },
+        {
+          "id": "g-bbq-chicken-3-1129b",
+          "text": "Coleslaw mix (Thu)"
+        },
+        {
+          "id": "g-bbq-chicken-4-1129b",
+          "text": "Coleslaw dressing (Thu)"
+        }
+      ]
+    },
+    "mami-flank-steak": {
+      "id": "mami-flank-steak",
+      "title": "Mami’s flank steak + potatoes + salad",
+      "do": "Mami’s flank steak grilled on the Traeger, with potatoes and salad; about 30 min.",
+      "well": "4",
+      "protein": "beef",
+      "prep": [
+        {
+          "kind": "marinate",
+          "item": "flank steak in Mami’s marinade",
+          "nightsBefore": 1
+        }
+      ],
+      "grocery": [
+        {
+          "id": "g-flank-0-1129b",
+          "text": "Flank steak, 3 lb (Sat)"
+        },
+        {
+          "id": "g-flank-1-1129b",
+          "text": "Vegetable oil (Sat)"
+        },
+        {
+          "id": "g-flank-2-1129b",
+          "text": "Worcestershire sauce (Sat)"
+        },
+        {
+          "id": "g-flank-3-1129b",
+          "text": "Lemon, 1 (Sat)"
+        },
+        {
+          "id": "g-flank-4-1129b",
+          "text": "Garlic, 1 head (Sat, Sun)"
+        },
+        {
+          "id": "g-flank-5-1129b",
+          "text": "Potatoes, 2 lb (Sat)"
+        },
+        {
+          "id": "g-flank-6-1129b",
+          "text": "Salad greens (Sat)"
         }
       ]
     }
   },
   "order": [
     "italian-wedding-soup",
-    "mama-huhu",
+    "hog-island",
     "grilled-pork-tenderloin",
-    "greek-chicken",
-    "breakfast-for-dinner",
+    "bbq-chicken-bowls",
     "sol-food",
+    "mami-flank-steak",
     "halibut-lemon-basil"
   ],
   "shops": [
