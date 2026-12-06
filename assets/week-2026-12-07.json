@@ -48,76 +48,31 @@
       "prep": [],
       "grocery": [
         {
-          "id": "g-greek-chicken-0-1206a",
-          "text": "Plain Greek yogurt, 1½ cups (Mon)"
+          "id": "g-greek-chicken-0-1206b",
+          "text": "Plain Greek yogurt, 1½ cups (Sun)"
         },
         {
-          "id": "g-greek-chicken-1-1206a",
-          "text": "Boneless, skinless chicken thighs, 2 lb (Mon)"
+          "id": "g-greek-chicken-1-1206b",
+          "text": "Boneless, skinless chicken thighs, 2 lb (Sun)"
         },
         {
-          "id": "g-greek-chicken-2-1206a",
-          "text": "Garlic, 1 head (Mon)"
+          "id": "g-greek-chicken-2-1206b",
+          "text": "Cucumbers (Persian or mini), 1½ lb (Sun)"
         },
         {
-          "id": "g-greek-chicken-3-1206a",
-          "text": "Cucumbers (Persian or mini), 1½ lb (Mon)"
+          "id": "g-greek-chicken-3-1206b",
+          "text": "Ripe tomatoes, 1 lb (Sun)"
         },
         {
-          "id": "g-greek-chicken-4-1206a",
-          "text": "Ripe tomatoes, 1 lb (Mon)"
+          "id": "g-greek-chicken-4-1206b",
+          "text": "Feta, 4 oz (Sun)"
         },
         {
-          "id": "g-greek-chicken-5-1206a",
-          "text": "Feta, 4 oz (Mon)"
-        },
-        {
-          "id": "g-greek-chicken-6-1206a",
-          "text": "Kalamata olives, pitted, ½ cup (Mon)"
+          "id": "g-greek-chicken-5-1206b",
+          "text": "Kalamata olives, pitted, ½ cup (Sun)"
         }
       ],
       "url": "https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad"
-    },
-    "ginger-dill-salmon": {
-      "id": "ginger-dill-salmon",
-      "title": "<a href=\"https://cooking.nytimes.com/recipes/1021938-ginger-dill-salmon\">Ginger-Dill Salmon</a> + citrus salad + quinoa",
-      "do": "Salmon slow-roasted under a dill-ginger paste with a grapefruit, orange and radish salad and avocado, about 25 min. Cook quinoa.",
-      "well": "4",
-      "protein": "fish",
-      "prep": [
-        {
-          "kind": "thaw",
-          "item": "salmon from freezer to fridge",
-          "nightsBefore": 1
-        }
-      ],
-      "grocery": [
-        {
-          "id": "g-ginger-dill-salmon-0-1206a",
-          "text": "Fresh dill, 1 bunch (Tue)"
-        },
-        {
-          "id": "g-ginger-dill-salmon-1-1206a",
-          "text": "Ginger, 2-inch piece (Tue, Sat)"
-        },
-        {
-          "id": "g-ginger-dill-salmon-2-1206a",
-          "text": "Grapefruit, 1 (Tue)"
-        },
-        {
-          "id": "g-ginger-dill-salmon-3-1206a",
-          "text": "Oranges, 2 (Tue)"
-        },
-        {
-          "id": "g-ginger-dill-salmon-4-1206a",
-          "text": "Radishes, 6 small (Tue)"
-        },
-        {
-          "id": "g-ginger-dill-salmon-5-1206a",
-          "text": "Avocado, 1 (Tue)"
-        }
-      ],
-      "url": "https://cooking.nytimes.com/recipes/1021938-ginger-dill-salmon"
     },
     "mama-huhu": {
       "id": "mama-huhu",
@@ -218,65 +173,101 @@
         {
           "id": "g-lemon-thyme-chicken-10-1206a",
           "text": "Russet potatoes, 4 (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-11-1206b",
+          "text": "Ginger, 2-inch piece (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-12-1206b",
+          "text": "Garlic, 1 head (Sat, Sun)"
         }
       ],
       "url": "https://cooking.nytimes.com/recipes/1017485-lemon-and-thyme-grilled-chicken-breasts"
     },
-    "mami-ropa-vieja": {
-      "id": "mami-ropa-vieja",
-      "title": "Mami’s ropa vieja + white rice + green salad",
-      "do": "Pressure-cook flank steak with bay leaves, peppercorns, salt, a quartered onion and ½ green pepper, covered in water, 20 min; shred and save the broth. Sauté onion, pepper strips and garlic until limp. Add roasted red peppers, tomato sauce, wine, bay leaf, ½ tsp sugar and olives; simmer 15 min. Add the beef (broth if dry); cover and simmer 20–30 min. Cook white rice; toss the salad.",
+    "smoked-tri-tip": {
+      "id": "smoked-tri-tip",
+      "title": "Smoked tri tip + Brussels sprouts, leeks and wild rice",
+      "do": "Smoked tri tip on the Traeger with Brussels sprouts, leeks and wild rice.",
       "well": "4",
       "protein": "beef",
+      "prep": [
+        {
+          "kind": "Season",
+          "item": "tri tip (or Monday morning)",
+          "nightsBefore": 1
+        }
+      ],
+      "grocery": [
+        {
+          "id": "g-smoked-tri-tip-0-1206b",
+          "text": "Tri tip (Mon)"
+        },
+        {
+          "id": "g-smoked-tri-tip-1-1206b",
+          "text": "Brussels sprouts, 1½ lb (Mon)"
+        },
+        {
+          "id": "g-smoked-tri-tip-2-1206b",
+          "text": "Leeks, 2 (Mon)"
+        },
+        {
+          "id": "g-smoked-tri-tip-3-1206b",
+          "text": "Wild rice (Mon)"
+        }
+      ]
+    },
+    "chicken-burrito-bowls": {
+      "id": "chicken-burrito-bowls",
+      "title": "Chicken burrito bowls",
+      "do": "Chicken burrito bowls with black beans, corn, salsa, lettuce and sour cream.",
+      "well": "4",
+      "protein": "chicken",
       "prep": [],
       "grocery": [
         {
-          "id": "g-mami-ropa-vieja-0-1206a",
-          "text": "Flank steak, 2½ lb (Sun)"
+          "id": "g-chicken-burrito-bowls-0-1206b",
+          "text": "Boneless, skinless chicken thighs or breasts, 2 lb (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-1-1206a",
-          "text": "Onions, 2 (Sun)"
+          "id": "g-chicken-burrito-bowls-1-1206b",
+          "text": "Black beans, 2 cans (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-2-1206a",
-          "text": "Green bell peppers, 2 (Sun)"
+          "id": "g-chicken-burrito-bowls-2-1206b",
+          "text": "Frozen or canned corn (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-3-1206a",
-          "text": "Garlic, 1 head (Sat, Sun)"
+          "id": "g-chicken-burrito-bowls-3-1206b",
+          "text": "Salsa (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-4-1206a",
-          "text": "Roasted red peppers, 7 oz jar (Sun)"
+          "id": "g-chicken-burrito-bowls-4-1206b",
+          "text": "Lettuce (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-5-1206a",
-          "text": "Tomato sauce, 8 oz can (Sun)"
+          "id": "g-chicken-burrito-bowls-5-1206b",
+          "text": "Limes, 2 (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-6-1206a",
-          "text": "Dry white wine (Sun)"
+          "id": "g-chicken-burrito-bowls-6-1206b",
+          "text": "Cilantro, 1 bunch (Tue)"
         },
         {
-          "id": "g-mami-ropa-vieja-7-1206a",
-          "text": "Pitted green olives, 1 cup (Sun)"
-        },
-        {
-          "id": "g-mami-ropa-vieja-8-1206a",
-          "text": "Salad greens (Sun)"
+          "id": "g-chicken-burrito-bowls-7-1206b",
+          "text": "Sour cream (Tue)"
         }
       ]
     }
   },
   "order": [
-    "greek-chicken",
-    "ginger-dill-salmon",
+    "smoked-tri-tip",
+    "chicken-burrito-bowls",
     "mama-huhu",
     "breakfast-for-dinner",
     "comforts-cafe",
     "lemon-thyme-chicken",
-    "mami-ropa-vieja"
+    "greek-chicken"
   ],
   "shops": [
     {

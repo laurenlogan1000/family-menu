@@ -1,22 +1,22 @@
 {
   "week": "2026-12-07",
-  "updatedAt": "2026-12-06T15:25:16Z",
+  "updatedAt": "2026-12-06T19:44:34Z",
   "order": [
-    "greek-chicken",
-    "ginger-dill-salmon",
+    "smoked-tri-tip",
+    "chicken-burrito-bowls",
     "mama-huhu",
     "breakfast-for-dinner",
     "comforts-cafe",
     "lemon-thyme-chicken",
-    "mami-ropa-vieja"
+    "greek-chicken"
   ],
   "scores": {
-    "greek-chicken": {
+    "smoked-tri-tip": {
       "well": "4",
       "likes": "",
       "ease": ""
     },
-    "ginger-dill-salmon": {
+    "chicken-burrito-bowls": {
       "well": "4",
       "likes": "",
       "ease": ""
@@ -41,7 +41,7 @@
       "likes": "",
       "ease": ""
     },
-    "mami-ropa-vieja": {
+    "greek-chicken": {
       "well": "4",
       "likes": "",
       "ease": ""

@@ -118,42 +118,6 @@
       "prep": [],
       "grocery": []
     },
-    "halibut-lemon-basil": {
-      "id": "halibut-lemon-basil",
-      "title": "Lemon-basil halibut + quinoa + green beans",
-      "do": "Lemon-basil halibut: marinate 30 min in lemon zest and juice, chopped basil, garlic and olive oil, then grill on the Traeger or pan-sear, 4–5 min per side.",
-      "well": "4",
-      "protein": "fish",
-      "prep": [
-        {
-          "kind": "thaw",
-          "item": "halibut from freezer to fridge",
-          "nightsBefore": 1
-        }
-      ],
-      "grocery": [
-        {
-          "id": "g-halibut-lemon-basil-0-1129a",
-          "text": "Halibut fillets, 1½ lb (Sun) — freeze until Sat night"
-        },
-        {
-          "id": "g-halibut-lemon-basil-1-1129a",
-          "text": "Lemons, 2 (Sun)"
-        },
-        {
-          "id": "g-halibut-lemon-basil-2-1129a",
-          "text": "Fresh basil, 1 bunch (Sun)"
-        },
-        {
-          "id": "g-halibut-lemon-basil-4-1129a",
-          "text": "Green beans, 1 lb (Sun)"
-        },
-        {
-          "id": "g-halibut-lemon-basil-5-1129b",
-          "text": "Quinoa (Sun)"
-        }
-      ]
-    },
     "hog-island": {
       "id": "hog-island",
       "title": "Hog Island Oyster Co. (Larkspur)",
@@ -236,6 +200,15 @@
           "text": "Salad greens (Sat)"
         }
       ]
+    },
+    "salmon-bowls": {
+      "id": "salmon-bowls",
+      "title": "Salmon bowls",
+      "do": "Salmon bowls.",
+      "well": "4",
+      "protein": "fish",
+      "prep": [],
+      "grocery": []
     }
   },
   "order": [
@@ -245,7 +218,7 @@
     "bbq-chicken-bowls",
     "sol-food",
     "mami-flank-steak",
-    "halibut-lemon-basil"
+    "salmon-bowls"
   ],
   "shops": [
     {
