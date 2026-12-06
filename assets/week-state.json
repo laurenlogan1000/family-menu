@@ -1,47 +1,47 @@
 {
-  "week": "2026-11-30",
-  "updatedAt": "2026-11-30T05:50:19Z",
+  "week": "2026-12-07",
+  "updatedAt": "2026-12-06T15:25:16Z",
   "order": [
-    "italian-wedding-soup",
-    "hog-island",
-    "grilled-pork-tenderloin",
-    "bbq-chicken-bowls",
-    "sol-food",
-    "mami-flank-steak",
-    "halibut-lemon-basil"
+    "greek-chicken",
+    "ginger-dill-salmon",
+    "mama-huhu",
+    "breakfast-for-dinner",
+    "comforts-cafe",
+    "lemon-thyme-chicken",
+    "mami-ropa-vieja"
   ],
   "scores": {
-    "italian-wedding-soup": {
+    "greek-chicken": {
       "well": "4",
       "likes": "",
       "ease": ""
     },
-    "grilled-pork-tenderloin": {
+    "ginger-dill-salmon": {
+      "well": "4",
+      "likes": "",
+      "ease": ""
+    },
+    "mama-huhu": {
+      "well": "4",
+      "likes": "",
+      "ease": ""
+    },
+    "breakfast-for-dinner": {
       "well": "3",
       "likes": "",
       "ease": ""
     },
-    "sol-food": {
+    "comforts-cafe": {
+      "well": "3",
+      "likes": "",
+      "ease": ""
+    },
+    "lemon-thyme-chicken": {
       "well": "4",
       "likes": "",
       "ease": ""
     },
-    "halibut-lemon-basil": {
-      "well": "4",
-      "likes": "",
-      "ease": ""
-    },
-    "hog-island": {
-      "well": "4",
-      "likes": "",
-      "ease": ""
-    },
-    "bbq-chicken-bowls": {
-      "well": "4",
-      "likes": "",
-      "ease": ""
-    },
-    "mami-flank-steak": {
+    "mami-ropa-vieja": {
       "well": "4",
       "likes": "",
       "ease": ""

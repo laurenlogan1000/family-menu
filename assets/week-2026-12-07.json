@@ -1,0 +1,302 @@
+{
+  "week": "2026-12-07",
+  "deck": "Dec 7–13",
+  "slots": [
+    {
+      "day": "mon",
+      "date": "2026-12-07",
+      "label": "Monday"
+    },
+    {
+      "day": "tue",
+      "date": "2026-12-08",
+      "label": "Tuesday"
+    },
+    {
+      "day": "wed",
+      "date": "2026-12-09",
+      "label": "Wednesday"
+    },
+    {
+      "day": "thu",
+      "date": "2026-12-10",
+      "label": "Thursday"
+    },
+    {
+      "day": "fri",
+      "date": "2026-12-11",
+      "label": "Friday"
+    },
+    {
+      "day": "sat",
+      "date": "2026-12-12",
+      "label": "Saturday"
+    },
+    {
+      "day": "sun",
+      "date": "2026-12-13",
+      "label": "Sunday"
+    }
+  ],
+  "meals": {
+    "greek-chicken": {
+      "id": "greek-chicken",
+      "title": "<a href=\"https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad\">Greek Chicken With Cucumber-Feta Salad</a>",
+      "do": "Yogurt-marinated chicken thighs seared, with a smashed cucumber, tomato, olive and feta salad, about 30 min. Salt and drain the cucumbers and tomatoes before cooking the chicken.",
+      "well": "4",
+      "protein": "chicken",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-greek-chicken-0-1206a",
+          "text": "Plain Greek yogurt, 1½ cups (Mon)"
+        },
+        {
+          "id": "g-greek-chicken-1-1206a",
+          "text": "Boneless, skinless chicken thighs, 2 lb (Mon)"
+        },
+        {
+          "id": "g-greek-chicken-2-1206a",
+          "text": "Garlic, 1 head (Mon)"
+        },
+        {
+          "id": "g-greek-chicken-3-1206a",
+          "text": "Cucumbers (Persian or mini), 1½ lb (Mon)"
+        },
+        {
+          "id": "g-greek-chicken-4-1206a",
+          "text": "Ripe tomatoes, 1 lb (Mon)"
+        },
+        {
+          "id": "g-greek-chicken-5-1206a",
+          "text": "Feta, 4 oz (Mon)"
+        },
+        {
+          "id": "g-greek-chicken-6-1206a",
+          "text": "Kalamata olives, pitted, ½ cup (Mon)"
+        }
+      ],
+      "url": "https://cooking.nytimes.com/recipes/1023135-greek-chicken-with-cucumber-feta-salad"
+    },
+    "ginger-dill-salmon": {
+      "id": "ginger-dill-salmon",
+      "title": "<a href=\"https://cooking.nytimes.com/recipes/1021938-ginger-dill-salmon\">Ginger-Dill Salmon</a> + citrus salad + quinoa",
+      "do": "Salmon slow-roasted under a dill-ginger paste with a grapefruit, orange and radish salad and avocado, about 25 min. Cook quinoa.",
+      "well": "4",
+      "protein": "fish",
+      "prep": [
+        {
+          "kind": "thaw",
+          "item": "salmon from freezer to fridge",
+          "nightsBefore": 1
+        }
+      ],
+      "grocery": [
+        {
+          "id": "g-ginger-dill-salmon-0-1206a",
+          "text": "Fresh dill, 1 bunch (Tue)"
+        },
+        {
+          "id": "g-ginger-dill-salmon-1-1206a",
+          "text": "Ginger, 2-inch piece (Tue, Sat)"
+        },
+        {
+          "id": "g-ginger-dill-salmon-2-1206a",
+          "text": "Grapefruit, 1 (Tue)"
+        },
+        {
+          "id": "g-ginger-dill-salmon-3-1206a",
+          "text": "Oranges, 2 (Tue)"
+        },
+        {
+          "id": "g-ginger-dill-salmon-4-1206a",
+          "text": "Radishes, 6 small (Tue)"
+        },
+        {
+          "id": "g-ginger-dill-salmon-5-1206a",
+          "text": "Avocado, 1 (Tue)"
+        }
+      ],
+      "url": "https://cooking.nytimes.com/recipes/1021938-ginger-dill-salmon"
+    },
+    "mama-huhu": {
+      "id": "mama-huhu",
+      "title": "Mama Huhu",
+      "do": "Pickup.",
+      "well": "4",
+      "protein": "out",
+      "prep": [],
+      "grocery": []
+    },
+    "breakfast-for-dinner": {
+      "id": "breakfast-for-dinner",
+      "title": "Breakfast for dinner: French toast, scrambled eggs, arugula salad, tomatoes and fruit",
+      "do": "Make French toast. Scramble eggs. Toss arugula salad; slice tomatoes and fruit.",
+      "well": "3",
+      "protein": "eggs",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-breakfast-for-dinner-0-1206a",
+          "text": "Eggs, 1 dozen (Thu)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-1-1206a",
+          "text": "Thick-sliced bread, 1 loaf (Thu)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-2-1206a",
+          "text": "Arugula (Thu)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-3-1206a",
+          "text": "Tomatoes (Thu)"
+        },
+        {
+          "id": "g-breakfast-for-dinner-4-1206a",
+          "text": "Fruit (Thu)"
+        }
+      ]
+    },
+    "comforts-cafe": {
+      "id": "comforts-cafe",
+      "title": "Comforts Cafe + peas and carrots",
+      "do": "Pickup. Order chicken, not beef. Steam frozen peas and carrots.",
+      "well": "3",
+      "protein": "out",
+      "prep": [],
+      "grocery": []
+    },
+    "lemon-thyme-chicken": {
+      "id": "lemon-thyme-chicken",
+      "title": "<a href=\"https://cooking.nytimes.com/recipes/1017485-lemon-and-thyme-grilled-chicken-breasts\">Lemon and Thyme Grilled Chicken Breasts</a> + <a href=\"https://cooking.nytimes.com/recipes/1018129-glazed-grilled-carrots\">Glazed Grilled Carrots</a> + baked potatoes",
+      "do": "Pounded chicken breasts marinated 1–2 hours in lemon, thyme and garlic, grilled hot and fast on the Traeger; carrots grilled low and tossed in a soy-balsamic glaze, about 35 min. Bake the potatoes.",
+      "well": "4",
+      "protein": "chicken",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-lemon-thyme-chicken-0-1206a",
+          "text": "Boneless, skinless chicken breasts, 2 lb (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-1-1206a",
+          "text": "Fresh thyme, 1 bunch (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-2-1206a",
+          "text": "Lemons, 2 (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-3-1206a",
+          "text": "Fresh basil or mint (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-4-1206a",
+          "text": "Carrots, 10 medium (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-5-1206a",
+          "text": "Soy sauce (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-6-1206a",
+          "text": "Dark brown sugar (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-7-1206a",
+          "text": "Fresh rosemary (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-8-1206a",
+          "text": "Vegetable oil (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-9-1206a",
+          "text": "Green onions (Sat)"
+        },
+        {
+          "id": "g-lemon-thyme-chicken-10-1206a",
+          "text": "Russet potatoes, 4 (Sat)"
+        }
+      ],
+      "url": "https://cooking.nytimes.com/recipes/1017485-lemon-and-thyme-grilled-chicken-breasts"
+    },
+    "mami-ropa-vieja": {
+      "id": "mami-ropa-vieja",
+      "title": "Mami’s ropa vieja + white rice + green salad",
+      "do": "Pressure-cook flank steak with bay leaves, peppercorns, salt, a quartered onion and ½ green pepper, covered in water, 20 min; shred and save the broth. Sauté onion, pepper strips and garlic until limp. Add roasted red peppers, tomato sauce, wine, bay leaf, ½ tsp sugar and olives; simmer 15 min. Add the beef (broth if dry); cover and simmer 20–30 min. Cook white rice; toss the salad.",
+      "well": "4",
+      "protein": "beef",
+      "prep": [],
+      "grocery": [
+        {
+          "id": "g-mami-ropa-vieja-0-1206a",
+          "text": "Flank steak, 2½ lb (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-1-1206a",
+          "text": "Onions, 2 (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-2-1206a",
+          "text": "Green bell peppers, 2 (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-3-1206a",
+          "text": "Garlic, 1 head (Sat, Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-4-1206a",
+          "text": "Roasted red peppers, 7 oz jar (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-5-1206a",
+          "text": "Tomato sauce, 8 oz can (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-6-1206a",
+          "text": "Dry white wine (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-7-1206a",
+          "text": "Pitted green olives, 1 cup (Sun)"
+        },
+        {
+          "id": "g-mami-ropa-vieja-8-1206a",
+          "text": "Salad greens (Sun)"
+        }
+      ]
+    }
+  },
+  "order": [
+    "greek-chicken",
+    "ginger-dill-salmon",
+    "mama-huhu",
+    "breakfast-for-dinner",
+    "comforts-cafe",
+    "lemon-thyme-chicken",
+    "mami-ropa-vieja"
+  ],
+  "shops": [
+    {
+      "id": "sunday",
+      "title": "Sunday shop (Mon–Thu)",
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "id": "thursday",
+      "title": "Thursday shop (Fri–Sun)",
+      "days": [
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}
